@@ -1,0 +1,8 @@
+{
+  "name": "Playful Kids Yoga Flyer Maker",
+  "description": "Customize headlines, age group, schedule, yoga poses & themes for a 100% vector printable kids yoga flyer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
